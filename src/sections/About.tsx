@@ -43,10 +43,13 @@ const About = () => {
             
             <div className="space-y-6 text-wedding-charcoal/70 font-light leading-relaxed text-lg">
               <p>
-                A Marisa Assessoria nasceu do desejo genuíno de transformar sonhos em realidade. Com uma abordagem boutique, limitamos o número de eventos que realizamos para garantir uma dedicação exclusiva a cada casal.
+                A Marisa Dias Assessoria em Eventos nasceu do desejo genuíno de transformar sonhos em realidade. Com uma abordagem boutique, limitamos o número de eventos que realizamos para garantir uma dedicação exclusiva a cada casal.
               </p>
               <p>
                 Acreditamos que o luxo está nos detalhes e na personalização. Nossa curadoria de fornecedores e nosso olhar atento garantem que seu evento não seja apenas bonito, mas que tenha a sua essência em cada pormenor.
+              </p>
+              <p className="text-wedding-gold font-medium italic border-l-2 border-wedding-gold pl-4">
+                Especialista em celebrar todas as formas de amor. Criamos eventos autênticos e inclusivos para que cada casal conte sua história do seu jeito.
               </p>
             </div>
 

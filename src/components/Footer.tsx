@@ -9,12 +9,13 @@ const Footer = () => {
           
           <div className="text-center md:text-left">
              <a href="#" className="inline-block text-3xl font-serif tracking-widest font-bold mb-6">
-             MARISA
+             MARISA DIAS
              <span className="text-wedding-gold">.</span>
            </a>
            <p className="text-white/40 text-sm font-light max-w-xs leading-relaxed">
              Assessoria exclusiva para casamentos e eventos sociais. Transformando sonhos em memórias eternas.
            </p>
+           <p className="text-white/40 text-sm font-light mt-2">Aricanduva e Região — Zona Leste, SP</p>
           </div>
 
           <div className="flex flex-col md:flex-row gap-12 md:gap-24 text-center md:text-left">
@@ -31,7 +32,7 @@ const Footer = () => {
             <div>
               <h4 className="text-wedding-gold text-xs uppercase tracking-widest font-bold mb-6">Social</h4>
               <ul className="space-y-4 text-sm font-light text-white/60">
-                <li><a href="#" className="hover:text-wedding-gold transition-colors flex items-center gap-2"><FaInstagram size={16} /> Instagram</a></li>
+                <li><a href="https://instagram.com/marisadiasassessoria" target="_blank" rel="noopener noreferrer" className="hover:text-wedding-gold transition-colors flex items-center gap-2"><FaInstagram size={16} /> @marisadiasassessoria</a></li>
                 <li><a href="#" className="hover:text-wedding-gold transition-colors flex items-center gap-2"><FaFacebook size={16} /> Facebook</a></li>
                 <li><a href="#" className="hover:text-wedding-gold transition-colors flex items-center gap-2"><FaTiktok size={16} /> TikTok</a></li>
               </ul>

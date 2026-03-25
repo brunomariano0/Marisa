@@ -2,7 +2,7 @@ import { FaWhatsapp } from 'react-icons/fa';
 import type { CSSProperties } from 'react';
 
 const WhatsAppButton = () => {
-  const phoneNumber = "5511994214921"; // Substitua pelo seu número (DDI + DDD + Número)
+  const phoneNumber = "5511958987650"; // Marisa Dias Assessoria em Eventos
   const message = "Olá! Gostaria de saber mais sobre seus serviços.";
   
   const url = `https://wa.me/${phoneNumber}?text=${encodeURIComponent(message)}`;

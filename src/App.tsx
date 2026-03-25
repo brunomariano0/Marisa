@@ -10,6 +10,8 @@ import Footer from './components/Footer';
 import WhatsAppButton from './components/WhatsAppButton';
 import ProjectDetails from './pages/ProjectDetails';
 
+import AppVip from './sections/AppVip';
+
 // Home Component wrapping the single page sections
 const Home = () => (
   <>
@@ -19,6 +21,7 @@ const Home = () => (
       <Hero />
       <About />
       <Services />
+      <AppVip />
       <Testimonials />
       <Gallery />
       <Contact />

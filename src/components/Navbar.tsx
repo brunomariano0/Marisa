@@ -62,7 +62,7 @@ const Navbar = () => {
            <span className={`text-base font-serif tracking-widest font-bold transition-colors duration-300 ${
              scrolled ? 'text-wedding-charcoal' : 'text-white'
            }`}>
-             MARISA ASSESSORIA
+             MARISA DIAS ASSESSORIA
              <span className="text-wedding-gold">.</span>
            </span>
         </a>

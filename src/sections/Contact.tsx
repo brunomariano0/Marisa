@@ -33,8 +33,8 @@ const Contact = () => {
                   <Phone size={24} strokeWidth={1} />
                 </div>
                 <div>
-                  <p className="text-xs text-wedding-gold font-bold uppercase tracking-widest mb-1">Telefone</p>
-                  <p className="text-xl text-wedding-charcoal font-serif">(11) 99999-9999</p>
+                  <p className="text-xs text-wedding-gold font-bold uppercase tracking-widest mb-1">Telefone / WhatsApp</p>
+                  <p className="text-xl text-wedding-charcoal font-serif">(11) 95898-7650</p>
                 </div>
               </div>
 
@@ -54,7 +54,7 @@ const Contact = () => {
                 </div>
                 <div>
                   <p className="text-xs text-wedding-gold font-bold uppercase tracking-widest mb-1">Endereço</p>
-                  <p className="text-xl text-wedding-charcoal font-serif">Av. Paulista, 1000 <br/> São Paulo, SP</p>
+                  <p className="text-xl text-wedding-charcoal font-serif">Aricanduva e Região <br/> Zona Leste, São Paulo - SP</p>
                 </div>
               </div>
             </div>
@@ -74,8 +74,8 @@ const Contact = () => {
             <form className="space-y-8">
               <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
                 <div className="relative">
-                  <input type="text" id="name" className="peer w-full border-b border-gray-300 py-2 placeholder-transparent focus:border-wedding-gold focus:outline-none transition-colors" placeholder="Nome" />
-                  <label htmlFor="name" className="absolute left-0 -top-3.5 text-xs text-wedding-gray transition-all peer-placeholder-shown:text-base peer-placeholder-shown:text-gray-400 peer-placeholder-shown:top-2 peer-focus:-top-3.5 peer-focus:text-xs peer-focus:text-wedding-gold">Nome Completo</label>
+                  <input type="text" id="couple" className="peer w-full border-b border-gray-300 py-2 placeholder-transparent focus:border-wedding-gold focus:outline-none transition-colors" placeholder="Nome do Casal" />
+                  <label htmlFor="couple" className="absolute left-0 -top-3.5 text-xs text-wedding-gray transition-all peer-placeholder-shown:text-base peer-placeholder-shown:text-gray-400 peer-placeholder-shown:top-2 peer-focus:-top-3.5 peer-focus:text-xs peer-focus:text-wedding-gold">Nome do Casal</label>
                 </div>
                 <div className="relative">
                   <input type="tel" id="phone" className="peer w-full border-b border-gray-300 py-2 placeholder-transparent focus:border-wedding-gold focus:outline-none transition-colors" placeholder="Telefone" />
